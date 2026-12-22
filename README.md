@@ -7,6 +7,21 @@ Performance and load testing project built with **Apache JMeter** (`dummyweb.jmx
 - **Automated HTML Reporting:** Generates JMeter HTML dashboard reports (`Result/Result HTML/`, `Result/Result Multi Data/`).
 - **Visual Documentation:** Execution snapshots stored under `Documentation/`.
 
+## Execution Results & Documentation
+
+### 1. JMeter Summary Report (50 Concurrent Users, 150 Samples)
+![JMeter Summary Report](Documentation/documentation-1.png)
+
+- **Configuration:** `Test Plan - Dummy Website` (`Thread Group 2`, 50 virtual users) with `CSV Data Set Config` driving `homepage`, `login`, and `add users`.
+- **Throughput & Reliability:** **150 total samples**, **0.00% error rate**, overall **17.7 req/sec** throughput, and **526 ms** average response time (`homepage` & `login` averaged **5 ms**, while `add users` averaged **1569 ms**).
+
+### 2. JMeter HTML Dashboard Report (APDEX & Latency Percentiles)
+![JMeter HTML Dashboard Report](Documentation/dokumentation-2.png)
+
+- **Requests Summary:** **100% PASS** (`150` passed, `0` failed).
+- **APDEX (T = 500 ms, F = 1500 ms):** Overall **0.763** (`homepage`: **1.000**, `login`: **1.000**, `add users`: **0.290** — identifying `add users` write operations as the primary latency bottleneck).
+- **Percentile Latencies:** 90th pct **2146.10 ms**, 95th pct **2573.30 ms**, 99th pct **3476.43 ms**.
+
 ## Project Structure
 ```text
 .
