@@ -1,6 +1,7 @@
 # API Performance & Load Testing — Apache JMeter
 
-Performance and load testing project built with **Apache JMeter** (`dummyweb.jmx`) to evaluate API response times, throughput, and error rates using CSV data-driven scenarios and HTML dashboard reporting.
+## Overview
+This project benchmarks the performance, stability, and concurrency handling of a dummy web API (`Test Plan - Dummy Website`) using **Apache JMeter 5.6.3**. It simulates **50 concurrent virtual users** executing `homepage`, `login`, and `add users` requests powered by CSV datasets, and analyzes latency percentiles, APDEX scores, and throughput bottlenecks via JMeter's HTML Dashboard.
 
 ## Key Capabilities
 - **Data-Driven Load Testing:** Parameterized API requests backed by CSV datasets (`File excel/file excel/dummywebsite.csv`, `dummywebsite-multi data.csv`, `data.csv`).
